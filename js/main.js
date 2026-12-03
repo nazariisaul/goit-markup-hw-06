@@ -1,6 +1,3 @@
-// Mobile menu and modal window logic.
-// Both components are toggled with the `is-open` class (styles live in
-// css/mobile-menu.css and css/modal.css) and are wired up via data-attributes.
 
 (() => {
   const OPEN_CLASS = 'is-open';
@@ -14,7 +11,6 @@
   const modalOpenBtns = document.querySelectorAll('[data-modal-open]');
   const modalCloseBtn = document.querySelector('[data-modal-close]');
 
-  // The element that opened the active window, so focus can be restored.
   let lastFocused = null;
 
   // ---------- Page scroll lock ----------
