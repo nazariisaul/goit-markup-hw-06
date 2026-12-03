@@ -1,3 +1,13 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   font-family: 'Roboto', sans-serif;
   color: #434455;
@@ -29,6 +39,11 @@ p {
 
 .section {
   padding: 96px 0;
+}
+
+/* Added by JS while a modal window or the mobile menu is open */
+.no-scroll {
+  overflow: hidden;
 }
 
 .sr-only {

@@ -14,6 +14,10 @@
 
   background-color: rgba(46, 47, 66, 0.4);
 
+  /* The modal has a fixed height, so let the overlay scroll on short screens */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
   opacity: 0;
   pointer-events: none;
   visibility: hidden;
@@ -37,6 +41,10 @@
   gap: 16px;
 
   position: relative;
+
+  /* "margin: auto" centers the modal and keeps its top reachable when it overflows */
+  margin: auto;
+  flex-shrink: 0;
 
   border-radius: 4px;
   padding: 72px 16px 24px;
