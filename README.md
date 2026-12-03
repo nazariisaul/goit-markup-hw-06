@@ -1,5 +1,3 @@
-# goit-markup-hw-06
-
 A responsive one-page website for a fictional digital agency, **WebStudio**.
 This is a homework project for the GoIT markup course: it practises semantic
 HTML, modular CSS, responsive (mobile first) layout, and basic vanilla
